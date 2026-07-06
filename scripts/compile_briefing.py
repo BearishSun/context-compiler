@@ -39,7 +39,7 @@ Behavior:
     itself contains ``` cannot break the document).
   * A table of contents with briefing line offsets is generated so a
     reader consuming the file in fixed-size chunks can navigate.
-  * Prints stats (lines, est. tokens, 2000-line chunk count) to stdout
+  * Prints stats (lines, est. tokens, 1000-line chunk count) to stdout
     and embeds them in the briefing header.
 
 Exit code 0 always (budget overrun is a warning, not an error), so the

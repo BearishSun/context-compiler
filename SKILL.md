@@ -139,7 +139,7 @@ One sub-folder per task; nothing is ever overwritten by the next run:
     task.md              # stage 0 — task statement (embedded in briefing)
     manifest-<slug>.json # stage 1 — one per explorer (references only)
     briefing.md          # stage 2 — script output, code verbatim, ≤ budget
-    plan.md [plan-N.md]  # stage 3 — planner output, ≤2000 lines per file
+    plan.md [plan-N.md]  # stage 3 — planner output, ≤1000 lines per file
     progress.md          # stage 4 — checklist + deviation log
     report.md            # stage 4 — final summary
   2026-07-05-rate-limits/      # next task, fully separate

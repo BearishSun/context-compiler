@@ -37,9 +37,9 @@ and stop. Be precise — each item costs a re-pack round.
 
 ## Step 3 — Write the plan
 
-Write `<run-dir>/plan.md`. **Hard limit: 2000 lines per plan
+Write `<run-dir>/plan.md`. **Hard limit: 1000 lines per plan
 file.** Strongly prefer one file. If it cannot fit: split at step
-boundaries into `plan-1.md`, `plan-2.md`, … (each ≤ 2000 lines) and make
+boundaries into `plan-1.md`, `plan-2.md`, … (each ≤ 1000 lines) and make
 `plan.md` a short index (parts, steps per part, reading order).
 
 Your reader is a weaker model. It should never have to make a design
